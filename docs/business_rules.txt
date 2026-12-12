@@ -1,0 +1,26 @@
+############################################################  go ahead and add any suggestions or modify the wrong option  #####################################################
+
+user options :
+	user can be an investor , buyer or admin
+		investor :
+			- can manage his profile
+			- can own lands or properties (land + buildings)
+			- can sell his properties , lands or buildings
+			- can manage his properties (CRUD)
+		buyer :
+			- can manage his profile
+			- can buy properties , land or buildings
+			- buyer can`t actually owns anything . (the deal happens outside the platform)
+			
+		admin : 
+			- manage the system 
+			- can add investors 
+		
+
+properties options (property is not an entity or a table just for demonstration) :
+	a property is a land + building (one or more building) .
+		- one land contains one or more building 
+		- one investor can owns one or more land
+		- one investor can owns one or more building ==== \	this means that one investor can be the owner of this land
+		- one investor can owns one or more property ==== /	and the other investor is the owner of the building ( correct if wrong )
+		- 
