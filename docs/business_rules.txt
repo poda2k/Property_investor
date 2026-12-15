@@ -24,3 +24,7 @@ properties options (property is not an entity or a table just for demonstration)
 		- one investor can owns one or more building ==== \	this means that one investor can be the owner of this land
 		- one investor can owns one or more property ==== /	and the other investor is the owner of the building ( correct if wrong )
 		- 
+
+city or area options ( city or area contains one or more region ) :
+		- a city contains one or more region .
+		- a region contains one or more propety . 
